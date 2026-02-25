@@ -1,0 +1,17 @@
+import streamlit as st
+
+st.title("Ravi Ranjan 🧑‍💻")
+st.markdown("*Aspiring ML Engineer* | Kolkata 📍")
+st.divider()
+st.header("About Me 📍🙋‍♂️")
+st.markdown("Main ek **passionate developer** hun jo **Machine Learning** sikh raha hun!")
+st.divider()
+st.header("Education 🎓")
+st.subheader("B.Tech — XYZ College — 2026")
+st.text("Relevant courses: Python, Data Structures, Mathematics")
+st.divider()
+st.header("Skills 💡")
+st.markdown("🐍 **Python** | 🤖 **Machine Learning** | 📊 **Streamlit**")
+st.divider()
+st.header("Contact Me 📞")
+st.markdown("[Google pe jao](https://www.google.com)")
